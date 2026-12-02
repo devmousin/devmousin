@@ -1,23 +1,56 @@
-# Hi there, I'm Mohammed Mousin Ali! 👋
+# Hi, I'm Mousin 👋
 
-I am an aspiring Full-Stack Web Developer currently working through **The Odin Project**. My long-term goal is to actively contribute to open source and participate in **Google Summer of Code (GSoC) 2027**. 
+I'm a first-year Computer Science student interested in building software, understanding how systems work, and solving practical engineering problems.
 
-I am documenting my entire learning journey in public to stay accountable, transparent, and focused on growth.
+I enjoy learning by building, experimenting with code, and exploring how different technologies fit together.
+
+### 👨‍💻 About Me
+
+- 🎓 First-year Computer Science student
+- 💻 Interested in Software Engineering and Cybersecurity
+- 🌱 Currently strengthening my JavaScript and learning Vue.js
+- 🐍 Exploring Python and backend development
+- 🐧 Learning Linux and improving my development workflow
+- 🌍 Interested in Open Source and collaborative software development
+
+### 🛠️ Technologies & Tools
+
+**Languages**
+- JavaScript
+- Python
+- HTML
+- CSS
+
+**Currently Learning**
+- Vue.js
+- Backend Development
+- Linux
+
+**Tools**
+- Git & GitHub
+- VS Code
+- WSL / Ubuntu
+
+### 🎯 Areas of Interest
+
+- Software Development
+- Cybersecurity
+- Artificial Intelligence
+- Open Source Software
+- Developer Tools
+
+### 📚 Current Learning Approach
+
+I believe in learning by understanding how things work, building small projects, reading existing codebases, and improving through feedback.
+
+I'm documenting my progress and continuously working to become a better engineer.
+
+### 🤝 Connect With Me
+
+- GitHub: [@devmousin](https://github.com/devmousin)
+- LinkedIn: [My LinkedIn Profile](YOUR_LINKEDIN_URL)
+- X: [My X Profile](YOUR_X_URL)
 
 ---
 
-### 🚀 What I'm Up To Right Now
-- 🔭 **Current Focus:** Mastered HTML and Git essentials; currently diving into CSS layout & Flexbox.
-- 🌱 **Learning Path:** Following The Odin Project's Full-Stack JavaScript pathway.
-- ✍️ **Building in Public:** Sharing my daily wins, blockers, and project launches on [X/Twitter](https://x.com/devmousin) and [LinkedIn](https://www.linkedin.com/in/devmousin/)
-
-### 🛠️ Tech Stack & Tools
-- **Languages:** HTML5, CSS3 (JavaScript coming soon!)
-- **Tools & Workflow:** Git, GitHub, Linux Command Line, VS Code
-
-### 📈 My Milestones & Projects
-- 🍳 [Odin Recipes](https://devmousin.github.io/odin-recipes/) - My very first project built from scratch using clean, semantic HTML and managed completely via the Git terminal. 
-
----
-
-*“Reliability over raw talent.” I’m here to learn out loud, accept constructive feedback, and build software that matters. Let's connect!* 😄
+*Always learning. Always building.*
