@@ -48,8 +48,8 @@ I'm documenting my progress and continuously working to become a better engineer
 ### 🤝 Connect With Me
 
 - GitHub: [@devmousin](https://github.com/devmousin)
-- LinkedIn: [My LinkedIn Profile](YOUR_LINKEDIN_URL)
-- X: [My X Profile](YOUR_X_URL)
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/devmousin/)
+- X: [My X Profile](https://x.com/devmousin)
 
 ---
 
